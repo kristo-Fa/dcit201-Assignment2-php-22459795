@@ -29,6 +29,8 @@ Direct Parent Class of ElectronicItem: Product
 TESTING FINAL METHOD OVERRIDE (TRY/CATCH)
 Caught Error: Cannot override final method Product::getSku()
 
+I used ai tools to explain why i had redlines at some sections of the code.
+q3 polymorphism/
 
 
 
