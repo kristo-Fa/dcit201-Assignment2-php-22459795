@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
-
+/*Gyewohene Kristo-Fa Osei
+22459795
+Q3(Polymorphism-Driver Program)*/
 require_once __DIR__ . '/Network.php';
 require_once __DIR__ . '/PaymentMethod.php';
 require_once __DIR__ . '/MobileMoney.php';
@@ -22,7 +24,7 @@ function checkout(PaymentMethod $method, float $amount): string {
     );
 }
 
-echo "=== QUESTION 3: CHECKOUT PAYMENT METHODS POLYMORPHISM TEST ===\n\n";
+echo " CHECKOUT PAYMENT METHODS POLYMORPHISM TEST \n";
 
 $methods = [
     new MobileMoney(Network::MTN, "0241234567"),
@@ -41,9 +43,8 @@ foreach ($methods as $method) {
     $totalFees += $method->getFee($purchaseAmount);
 }
 
-echo "\n------------------------------------------------------------------------------------\n";
+
 echo "TOTAL FEES COLLECTED: GHS " . number_format($totalFees, 2) . "\n";
-echo "------------------------------------------------------------------------------------\n\n";
 
 echo "--- TESTING INVALID MOBILE MONEY NUMBER (TRY/CATCH) ---\n";
 
