@@ -1,0 +1,17 @@
+# Operating System Files 
+.DS_Store 
+Thumbs.db 
+desktop.ini 
+
+# IDE & Editor Folders 
+.vscode/
+.idea/ 
+*.swp 
+*.swo 
+
+# Temporary Output Files (Q4 generated reports)
+output/*.csv 
+output/*.md 
+
+# Vendor / Composer dependencies (if any)
+/vendor/
