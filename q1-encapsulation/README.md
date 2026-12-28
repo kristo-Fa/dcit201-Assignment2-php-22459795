@@ -1,4 +1,4 @@
- How to Run
+ ###How to Run
 Question 1: Encapsulation (Student Academic Record) 
 cd q1-encapsulation 
 php index.php 
@@ -43,4 +43,4 @@ QUESTION 1: STUDENT RECORD ENCAPSULATION TEST
  $studentId(public readonly): A student ID is a permanent identifier that does not change after record creation Making it publicallows external client code to read the ID directly without needing a getter method, while readonly guarantees that the ID can never be altered or corrupted after instantiation .
  $scores (private): The $scores array contains mutable academic data that must be strictly protected by business logic rules (such as validating 4-letter/3-digit course codes, enforcing 0–100 score ranges, and preventing duplicate entries) . If $scores were public, external code could bypass addScore() and insert invalid or duplicate scores directly into the array .
 
- i used ai tool to explain the causes of the red lines in my code and corrected them.
+ i used ai tool to explain the causes of the red lines in my code and corrected them.###
